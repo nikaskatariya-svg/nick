@@ -1,20 +1,20 @@
-# IndTube.com
+# YSVTube - Video Sharing Platform
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IndTube - Video Sharing Platform</title>
+    <title>YSVTube - Share Your Videos</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>Welcome to IndTube</h1>
+        <h1>Welcome to YSVTube</h1>
         <nav>
             <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#upload">Upload Video</a></li>
+                <li><a href="#upload">Upload</a></li>
                 <li><a href="#trending">Trending</a></li>
                 <li><a href="#contact">Contact Us</a></li>
             </ul>
@@ -51,22 +51,31 @@
 
         <section id="trending">
             <h2>Trending Videos</h2>
-            <div class="trending-videos">
-                <video controls>
-                    <source src="trending1.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
-                <video controls>
-                    <source src="trending2.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                </video>
+            <div class="video-list">
+                <article>
+                    <h3>Trending Video 1</h3>
+                    <video controls>
+                        <source src="trending1.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </article>
+                <article>
+                    <h3>Trending Video 2</h3>
+                    <video controls>
+                        <source src="trending2.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </article>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2023 IndTube.com. All rights reserved.</p>
-        <p><a href="#contact">Contact Us</a></p>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: support@ysvtube.com</p>
+        </section>
+        <p>&copy; 2023 YSVTube. All rights reserved.</p>
     </footer>
 </body>
 </html>
